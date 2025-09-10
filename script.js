@@ -1,7 +1,7 @@
 
 /* Global variables */
-var who = "wooden shoe";
-var joke = "Wooden shoe like to know!";
+var who = "boo";
+var joke = "don't cry it's just a joke!";
 var expected = who + " who?";
 
 /* Simple version */
